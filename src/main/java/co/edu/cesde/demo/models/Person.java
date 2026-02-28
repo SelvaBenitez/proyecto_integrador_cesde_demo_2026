@@ -2,12 +2,14 @@ package co.edu.cesde.demo.models;
 
 public class Person {
 
-    long user_id;
-    String code;
-    long document_number;
-    String first_name;
-    String last_name;
+    private long user_id;
+    private String code;
+    private long document_number;
+    private String first_name;
+    private String last_name;
     boolean status;
+
+    public Person() {}
 
     public Person(long user_id, boolean status, String last_name, String first_name, long document_number, String code) {
         this.user_id = user_id;
@@ -64,6 +66,18 @@ public class Person {
 
     public void setUser_id(long user_id) {
         this.user_id = user_id;
+    }
+
+    @Override
+    public String toString() {
+        return
+                "userId=" + user_id +
+                ", code= "  + code + '\'' +
+                ", documentNumber= " + document_number + '\'' +
+                ", firstName= " + first_name + '\'' +
+                ", lastName= " + last_name +'\''+
+                ", status= " + status;
+
     }
 
 }
