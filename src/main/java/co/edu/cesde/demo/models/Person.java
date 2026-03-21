@@ -2,22 +2,25 @@ package co.edu.cesde.demo.models;
 
 public class Person {
 
-    private long user_id;
-    private String code;
-    private long document_number;
-    private String first_name;
-    private String last_name;
-    boolean status;
+    protected long user_id;
+    protected String code;
+    protected String document_number;
+    protected String first_name;
+    protected String last_name;
+    protected boolean status;
 
     public Person() {}
 
-    public Person(long user_id, boolean status, String last_name, String first_name, long document_number, String code) {
+    public Person(long user_id, String code, String document_number, String first_name, String last_name, boolean status) {
         this.user_id = user_id;
-        this.status = status;
-        this.last_name = last_name;
-        this.first_name = first_name;
-        this.document_number = document_number;
         this.code = code;
+        this.document_number = document_number;
+        this.first_name = first_name;
+        this.last_name = last_name;
+        this.status = status;
+    }
+
+    public Person(long userId, boolean b, String benitez, String selva, long l, String number) {
     }
 
     public boolean isStatus() {
@@ -44,11 +47,11 @@ public class Person {
         this.first_name = first_name;
     }
 
-    public long getDocument_number() {
+    public String getDocument_number() {
         return document_number;
     }
 
-    public void setDocument_number(long document_number) {
+    public void setDocument_number(String document_number) {
         this.document_number = document_number;
     }
 

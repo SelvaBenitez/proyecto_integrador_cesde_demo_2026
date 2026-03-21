@@ -10,6 +10,15 @@ public class Student extends Person {
 
     }
 
+    private Long studentId;
+
+    public void setStudentId(Long studentId) {
+            this.studentId = studentId;
+        }
+        public Long getStudentId() {
+            return studentId;
+        }
+
     public Student(String birthDate) {
         this.birthDate = birthDate;
     }
