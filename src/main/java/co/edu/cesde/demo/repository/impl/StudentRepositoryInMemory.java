@@ -73,7 +73,7 @@ public class StudentRepositoryInMemory implements StudentRepository {
     }
 
     @Override
-    public boolean existsById(Long studentId) {
+    public boolean existsById(Student studentId) {
         if (students == null || studentId < 0L) {
             return false;
         }

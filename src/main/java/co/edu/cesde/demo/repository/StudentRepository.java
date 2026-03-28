@@ -22,7 +22,7 @@ public interface StudentRepository {
 
     List<Student> findAll(); //Para que me devuleva una lista de estudiantes
     //Revisar un esdtuante ya registrado.
-    boolean existsById(Long studentId);
+    boolean existsById(String studentId);
 
 
 }
